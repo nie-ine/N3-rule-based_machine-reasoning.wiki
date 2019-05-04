@@ -1,8 +1,8 @@
 ## N3 Rules:
 Examples of rules to be used with a machine reasoner that can consume [OWL Full](https://www.w3.org/TR/2004/REC-owl-features-20040210) in full [Notation3](http://www.w3.org/TeamSubmission/n3/) (N3) syntax.    
 ## Machine Reasoning:
-### E.g. the EYE reasoner:
-https://github.com/josd/eye
+### E.g. the EYE reasoner:  
+https://github.com/josd/eye  
 http://eulersharp.sourceforge.net/  
 https://sourceforge.net/projects/eulersharp/files/eulersharp/  
 ### Basic command example for EYE:
